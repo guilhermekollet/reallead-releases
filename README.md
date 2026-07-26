@@ -3,7 +3,7 @@
 Este repositório existe apenas para **distribuir os instaladores** do app desktop
 do RealLead. O código-fonte é privado.
 
-Baixe pela página oficial: **https://dash.reallead.com.br/download**
+Baixe pela página oficial: [https://reallead.com.br/download](https://dash.reallead.com.br/download)
 ou direto em [Releases](../../releases/latest).
 
 ## Plataformas
